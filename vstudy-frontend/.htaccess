@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /
+
+# Chuyển hướng tất cả các yêu cầu không phải là file hoặc thư mục
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Tới file index.php
+RewriteRule ^ index.php [L]

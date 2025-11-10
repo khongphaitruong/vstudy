@@ -1,0 +1,87 @@
+/* File: vstudy-frontend/assets/css/style.css */
+
+body {
+    font-size: .875rem;
+}
+
+/* * Sidebar 
+ */
+.sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100; /* Behind the navbar */
+    padding: 48px 0 0; /* Height of navbar */
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        top: 5rem;
+    }
+}
+
+.sidebar-sticky {
+    position: relative;
+    top: 0;
+    height: calc(100vh - 48px);
+    padding-top: .5rem;
+    overflow-x: hidden;
+    overflow-y: auto; /* Scrollable contents if viewport is shorter than content. */
+}
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: #333;
+    padding: .75rem 1.5rem;
+}
+
+.sidebar .nav-link .feather {
+    margin-right: 4px;
+    color: #727272;
+}
+
+.sidebar .nav-link.active {
+    color: #0d6efd; /* Bootstrap blue */
+}
+
+/* CSS cho menu xổ xuống */
+.sidebar .nav-item .collapse-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.sidebar .nav-item .collapse-toggle::after {
+    content: ' \25BC'; /* Mũi tên xuống */
+    font-size: .6em;
+    transition: transform 0.2s ease-in-out;
+}
+.sidebar .nav-item .collapse-toggle[aria-expanded="true"]::after {
+    transform: rotate(180deg); /* Xoay mũi tên */
+}
+
+/* Căn lề cho menu con */
+.sidebar .nav-item .nav-collapse {
+    padding-left: 1.5rem;
+}
+.sidebar .nav-item .nav-collapse .nav-link {
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+}
+
+/* * Navbar (Thanh top)
+ */
+.navbar-brand {
+    padding-top: .75rem;
+    padding-bottom: .75rem;
+    font-size: 1rem;
+    background-color: rgba(0, 0, 0, .25);
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .25);
+}
+
+.navbar .navbar-toggler {
+    top: .25rem;
+    right: 1rem;
+}
